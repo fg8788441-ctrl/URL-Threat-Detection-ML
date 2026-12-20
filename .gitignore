@@ -21,3 +21,5 @@ Thumbs.db
 # Keep only the current trained model in Git
 models/*.joblib
 !models/url_model_v2.joblib
+
+src/features_v1.py
