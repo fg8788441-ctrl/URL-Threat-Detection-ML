@@ -1,0 +1,10 @@
+URL,label,category,group,source,prediction,phishing_probability,result
+https://github.com,0,homepage,DOMAIN:github.com,manual_external_diagnostic,1,0.981744012453205,FALSE POSITIVE
+https://github.com/microsoft/vscode,0,deep_path,DOMAIN:github.com,manual_external_diagnostic,1,0.9929292200992533,FALSE POSITIVE
+https://en.wikipedia.org/wiki/Computer_science,0,deep_path,DOMAIN:wikipedia.org,manual_external_diagnostic,1,1.0,FALSE POSITIVE
+https://www.microsoft.com/en-us/,0,deep_path,DOMAIN:microsoft.com,manual_external_diagnostic,1,0.9896124284308834,FALSE POSITIVE
+https://learn.microsoft.com/en-us/,0,subdomain,DOMAIN:microsoft.com,manual_external_diagnostic,1,0.9950819224871869,FALSE POSITIVE
+https://docs.github.com/en,0,subdomain,DOMAIN:github.com,manual_external_diagnostic,1,0.9934803478530199,FALSE POSITIVE
+https://www.google.com/search?q=python+tutorial,0,query_parameters,GOOGLE_SEARCH:python tutorial,manual_external_diagnostic,1,1.0,FALSE POSITIVE
+https://www.apple.com/support/,0,deep_path,DOMAIN:apple.com,manual_external_diagnostic,1,0.986856336537025,FALSE POSITIVE
+https://www.un.org/en,0,deep_path,DOMAIN:un.org,manual_external_diagnostic,1,0.9604277103102375,FALSE POSITIVE

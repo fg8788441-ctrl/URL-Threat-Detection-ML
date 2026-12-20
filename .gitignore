@@ -23,3 +23,6 @@ models/*.joblib
 !models/url_model_v2.joblib
 
 src/features_v1.py
+
+# Local environment file
+/ENV file.env

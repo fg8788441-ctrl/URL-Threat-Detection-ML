@@ -1,0 +1,21 @@
+URL,label,category,predicted_label,phishing_probability,prediction_result
+https://www.bbc.com,0,homepage,0,0.0024180920503600665,Correct: Predicted Legitimate
+https://www.bbc.com/news,0,deep_path,1,0.9734598123896118,FALSE POSITIVE: Predicted Phishing
+https://github.com,0,homepage,1,0.9738511139326899,FALSE POSITIVE: Predicted Phishing
+https://github.com/microsoft/vscode,0,deep_path,1,1.0,FALSE POSITIVE: Predicted Phishing
+https://docs.python.org,0,homepage,1,0.9125953455878573,FALSE POSITIVE: Predicted Phishing
+https://docs.python.org/3/library/,0,documentation,1,1.0,FALSE POSITIVE: Predicted Phishing
+https://en.wikipedia.org/wiki/Computer_science,0,deep_path,1,1.0,FALSE POSITIVE: Predicted Phishing
+https://www.nasa.gov/missions/,0,deep_path,1,0.9722981933981397,FALSE POSITIVE: Predicted Phishing
+https://developer.mozilla.org/en-US/docs/Web/JavaScript,0,documentation,1,1.0,FALSE POSITIVE: Predicted Phishing
+https://www.who.int/news,0,deep_path,1,0.9734598123896118,FALSE POSITIVE: Predicted Phishing
+https://www.microsoft.com/en-us/,0,deep_path,1,0.9767622764472356,FALSE POSITIVE: Predicted Phishing
+https://support.google.com,0,subdomain,1,0.897724377926274,FALSE POSITIVE: Predicted Phishing
+https://learn.microsoft.com/en-us/,0,subdomain,1,0.9928109733647665,FALSE POSITIVE: Predicted Phishing
+https://docs.github.com/en,0,subdomain,1,1.0,FALSE POSITIVE: Predicted Phishing
+https://stackoverflow.com/questions,0,deep_path,1,1.0,FALSE POSITIVE: Predicted Phishing
+https://www.google.com/search?q=python+tutorial,0,query_parameters,1,1.0,FALSE POSITIVE: Predicted Phishing
+https://www.python.org/downloads/,0,deep_path,1,0.9736274063693567,FALSE POSITIVE: Predicted Phishing
+https://www.apple.com/support/,0,deep_path,1,0.9736274063693567,FALSE POSITIVE: Predicted Phishing
+https://www.nist.gov/publications,0,deep_path,1,0.9736274063693567,FALSE POSITIVE: Predicted Phishing
+https://www.un.org/en,0,deep_path,1,0.9667931457229452,FALSE POSITIVE: Predicted Phishing
