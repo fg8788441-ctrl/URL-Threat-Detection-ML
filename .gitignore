@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+
+# Dataset files
+data/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Keep only the current trained model in Git
+models/*.joblib
+!models/url_model_v2.joblib
